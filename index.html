@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Irfana Sheerin, Computer Science and Engineering student and aspiring web developer.">
+  <title>Irfana Sheerin | Web Developer Portfolio</title>
+  <style>
+    :root{--bg:#0b1020;--panel:#121a2d;--text:#eef3ff;--muted:#aab6cc;--accent:#7c9cff;--line:#26324b}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:radial-gradient(circle at 80% 0%,#1b2a50 0,transparent 34%),var(--bg);color:var(--text);line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,90%);margin:auto}
+    header{position:sticky;top:0;background:rgba(11,16,32,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}
+    nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:800;letter-spacing:.3px}.brand span{color:var(--accent)}
+    .navlinks{display:flex;gap:22px;color:var(--muted);font-size:.92rem}.navlinks a:hover{color:white}
+    .hero{padding:92px 0 72px;display:grid;grid-template-columns:1.5fr .8fr;gap:40px;align-items:center}
+    .eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}
+    h1{font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.08;margin:14px 0}
+    h1 span{color:var(--accent)}.lead{color:var(--muted);font-size:1.12rem;max-width:650px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-block;padding:11px 18px;border-radius:10px;border:1px solid var(--accent);font-weight:700}
+    .primary{background:var(--accent);color:#081126}.secondary{color:var(--text)}
+    .hero-card,.card{background:linear-gradient(145deg,rgba(24,36,62,.96),rgba(16,24,42,.96));border:1px solid var(--line);border-radius:18px;padding:24px}
+    .hero-card .initials{height:84px;width:84px;border-radius:22px;display:grid;place-items:center;background:#253968;color:#cbd8ff;font-size:2rem;font-weight:800;margin-bottom:18px}
+    .hero-card p{color:var(--muted);margin-bottom:0}.section{padding:54px 0}
+    h2{font-size:2rem;margin:0 0 24px}.sub{color:var(--muted);margin-top:-14px;margin-bottom:25px}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+    .card h3{margin:0 0 8px}.card p{color:var(--muted);margin:0 0 16px}
+    .tags{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}
+    .tag{font-size:.78rem;color:#d8e1ff;background:#202e4c;border:1px solid #33466d;padding:5px 9px;border-radius:999px}
+    .links{display:flex;gap:16px;flex-wrap:wrap;color:#aebfff;font-weight:700;font-size:.9rem}
+    .skills{display:flex;flex-wrap:wrap;gap:10px}.skill{background:var(--panel);border:1px solid var(--line);padding:10px 14px;border-radius:10px}
+    .edu{border-left:3px solid var(--accent);padding:4px 0 4px 18px}.edu p{color:var(--muted);margin:5px 0}
+    footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}
+    @media(max-width:720px){.hero{grid-template-columns:1fr;padding-top:62px}.grid{grid-template-columns:1fr}.navlinks{gap:12px;font-size:.8rem}.navlinks a:nth-child(2){display:none}}
+  </style>
+</head>
+<body>
+<header><nav class="wrap">
+  <a class="brand" href="#home">IRFANA<span>.</span></a>
+  <div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+</nav></header>
+<main>
+<section class="hero wrap" id="home">
+  <div>
+    <div class="eyebrow">Computer Science & Engineering Student</div>
+    <h1>Hi, I'm <span>Irfana Sheerin.</span></h1>
+    <p class="lead">Aspiring web developer interested in building useful, user-friendly web experiences. I enjoy learning new technologies and turning ideas into practical projects.</p>
+    <div class="actions">
+      <a class="btn primary" href="#projects">View My Projects</a>
+      <a class="btn secondary" href="mailto:irfanasheerin4@gmail.com">Contact Me</a>
+    </div>
+  </div>
+  <aside class="hero-card">
+    <div class="initials">IS</div>
+    <h3>Web Development</h3>
+    <p>HTML · CSS · JavaScript · React · Python · SQL</p>
+  </aside>
+</section>
+
+<section class="section wrap" id="about">
+  <h2>About Me</h2>
+  <p class="lead">I am a Computer Science and Engineering student at SCAD College of Engineering and Technology. I have a foundation in frontend web development and programming, and I am building my practical skills through projects. I am a quick learner, adaptable, and motivated to gain real-world experience.</p>
+</section>
+
+<section class="section wrap" id="skills">
+  <h2>Technical Skills</h2>
+  <div class="skills">
+    <span class="skill">HTML5</span><span class="skill">CSS3</span><span class="skill">JavaScript</span>
+    <span class="skill">React</span><span class="skill">Python</span><span class="skill">SQL</span>
+    <span class="skill">Flask</span><span class="skill">SQLite</span><span class="skill">Git & GitHub</span>
+    <span class="skill">Responsive Web Design</span>
+  </div>
+</section>
+
+<section class="section wrap" id="projects">
+  <h2>Selected Projects</h2>
+  <p class="sub">A few projects that demonstrate my development interests and practical learning.</p>
+  <div class="grid">
+    <article class="card">
+      <h3>Product Admin Dashboard</h3>
+      <p>A frontend dashboard for managing product information. Admins can view products, add new products, edit product details and delete products.</p>
+      <div class="tags"><span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">Frontend</span><span class="tag">CRUD</span></div>
+      <div class="links"><a href="https://github.com/irfanasheerin22-cloud/product-admin-dashboard" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://product-admin-dashboard-e9u9.onrender.com/" target="_blank" rel="noreferrer">Live Demo ↗</a></div>
+    </article>
+    <article class="card">
+      <h3>BorderGuardX</h3>
+      <p>A project developed for a Smart India Hackathon initiative, focused on applying technology to a border-security problem statement.</p>
+      <div class="tags"><span class="tag">Web Development</span><span class="tag">Project Collaboration</span></div>
+      <div class="links"><a href="https://github.com/irfanasheerin22-cloud/BorderGuardX" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://borderguardx-web.onrender.com" target="_blank" rel="noreferrer">Live Demo ↗</a></div>
+    </article>
+    <article class="card">
+      <h3>PhishShare</h3>
+      <p>A collaborative phishing-warning web application for college communities. Users can report suspicious URLs, while administrators can review reports and update their status.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">SQLite</span><span class="tag">HTML/CSS/JS</span></div>
+      <div class="links"><a href="https://github.com/smariammal-lab/PhishShare" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+    </article>
+  </div>
+</section>
+
+<section class="section wrap" id="education">
+  <h2>Education</h2>
+  <div class="edu">
+    <h3>Bachelor of Engineering – Computer Science and Engineering</h3>
+    <p>SCAD College of Engineering and Technology</p>
+    <p>Currently pursuing undergraduate studies.</p>
+  </div>
+</section>
+
+<section class="section wrap" id="contact">
+  <h2>Let's Connect</h2>
+  <p class="lead">I am open to internship opportunities, learning experiences and collaboration.</p>
+  <div class="actions">
+    <a class="btn primary" href="mailto:irfanasheerin4@gmail.com">Email Me</a>
+    <a class="btn secondary" href="https://github.com/irfanasheerin22-cloud" target="_blank" rel="noreferrer">GitHub Profile</a>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 Irfana Sheerin. Built with HTML and CSS.</div></footer>
+</body>
+</html>
