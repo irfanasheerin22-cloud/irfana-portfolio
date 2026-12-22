@@ -1,122 +1,205 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of Irfana Sheerin, Computer Science and Engineering student and aspiring web developer.">
-  <title>Irfana Sheerin | Web Developer Portfolio</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#070914" />
+  <meta name="description" content="Mohamed Irfana Sheerin — Computer Science student focused on full-stack development and cybersecurity." />
+  <title>Mohamed Irfana Sheerin | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root{--bg:#0b1020;--panel:#121a2d;--text:#eef3ff;--muted:#aab6cc;--accent:#7c9cff;--line:#26324b}
-    *{box-sizing:border-box} html{scroll-behavior:smooth}
-    body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:radial-gradient(circle at 80% 0%,#1b2a50 0,transparent 34%),var(--bg);color:var(--text);line-height:1.65}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,90%);margin:auto}
-    header{position:sticky;top:0;background:rgba(11,16,32,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}
-    nav{height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-    .brand{font-weight:800;letter-spacing:.3px}.brand span{color:var(--accent)}
-    .navlinks{display:flex;gap:22px;color:var(--muted);font-size:.92rem}.navlinks a:hover{color:white}
-    .hero{padding:92px 0 72px;display:grid;grid-template-columns:1.5fr .8fr;gap:40px;align-items:center}
-    .eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}
-    h1{font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.08;margin:14px 0}
-    h1 span{color:var(--accent)}.lead{color:var(--muted);font-size:1.12rem;max-width:650px}
-    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
-    .btn{display:inline-block;padding:11px 18px;border-radius:10px;border:1px solid var(--accent);font-weight:700}
-    .primary{background:var(--accent);color:#081126}.secondary{color:var(--text)}
-    .hero-card,.card{background:linear-gradient(145deg,rgba(24,36,62,.96),rgba(16,24,42,.96));border:1px solid var(--line);border-radius:18px;padding:24px}
-    .hero-card .initials{height:84px;width:84px;border-radius:22px;display:grid;place-items:center;background:#253968;color:#cbd8ff;font-size:2rem;font-weight:800;margin-bottom:18px}
-    .hero-card p{color:var(--muted);margin-bottom:0}.section{padding:54px 0}
-    h2{font-size:2rem;margin:0 0 24px}.sub{color:var(--muted);margin-top:-14px;margin-bottom:25px}
-    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-    .card h3{margin:0 0 8px}.card p{color:var(--muted);margin:0 0 16px}
-    .tags{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}
-    .tag{font-size:.78rem;color:#d8e1ff;background:#202e4c;border:1px solid #33466d;padding:5px 9px;border-radius:999px}
-    .links{display:flex;gap:16px;flex-wrap:wrap;color:#aebfff;font-weight:700;font-size:.9rem}
-    .skills{display:flex;flex-wrap:wrap;gap:10px}.skill{background:var(--panel);border:1px solid var(--line);padding:10px 14px;border-radius:10px}
-    .edu{border-left:3px solid var(--accent);padding:4px 0 4px 18px}.edu p{color:var(--muted);margin:5px 0}
-    footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:.9rem}
-    @media(max-width:720px){.hero{grid-template-columns:1fr;padding-top:62px}.grid{grid-template-columns:1fr}.navlinks{gap:12px;font-size:.8rem}.navlinks a:nth-child(2){display:none}}
+    :root{--bg:#070914;--panel:rgba(16,22,43,.68);--line:rgba(151,169,255,.16);--text:#f4f6ff;--muted:#a4abc5;--blue:#63d9ff;--violet:#a78bfa;--pink:#ed8bff;--max:1160px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;line-height:1.65}
+    body:before{content:"";position:fixed;inset:0;z-index:-3;background:radial-gradient(ellipse at 75% 12%,rgba(89,79,209,.19),transparent 34%),radial-gradient(ellipse at 10% 52%,rgba(20,157,211,.12),transparent 34%),linear-gradient(145deg,#070914,#090d1e 55%,#070914)}
+    #stars{position:fixed;inset:0;z-index:-2;pointer-events:none;opacity:.7}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    .mono{font-family:"DM Mono",monospace}
+    .nav{position:fixed;z-index:20;top:14px;left:50%;transform:translateX(-50%);width:min(1050px,calc(100% - 28px));display:flex;align-items:center;justify-content:space-between;padding:12px 18px;border:1px solid var(--line);border-radius:18px;background:rgba(8,12,28,.72);backdrop-filter:blur(18px);box-shadow:0 12px 40px #0005}
+    .brand{font-weight:800;letter-spacing:-.7px}.brand b{color:var(--blue)}
+    .navlinks{display:flex;gap:23px;color:#c4c9dc;font-size:12px;font-weight:700}
+    .navlinks a:hover{color:var(--blue)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:1px solid rgba(99,217,255,.42);border-radius:12px;padding:11px 16px;font-size:12px;font-weight:800;letter-spacing:.2px;background:linear-gradient(110deg,rgba(48,160,220,.2),rgba(167,139,250,.2));box-shadow:0 0 24px rgba(99,217,255,.08);transition:.25s}
+    .nav-cta:hover,.btn:hover{transform:translateY(-3px);box-shadow:0 0 28px rgba(99,217,255,.22);border-color:var(--blue)}
+    .hero{min-height:760px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:30px;padding-top:120px;padding-bottom:80px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--blue);font:11px "DM Mono",monospace;letter-spacing:1.5px;text-transform:uppercase;border:1px solid rgba(99,217,255,.2);border-radius:30px;padding:8px 12px;background:#63d9ff0b}
+    .dot{width:7px;height:7px;border-radius:50%;background:#7df5c4;box-shadow:0 0 12px #7df5c4}
+    h1{font-size:clamp(42px,6vw,76px);line-height:1.05;letter-spacing:-4px;margin:24px 0 18px;font-weight:800}
+    h1 span{background:linear-gradient(100deg,var(--blue),#b8a2ff 55%,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .intro{max-width:590px;color:var(--muted);font-size:15px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn.primary{background:linear-gradient(110deg,#237da7,#6550b7);border-color:transparent}
+    .btn.ghost{background:rgba(255,255,255,.035);border-color:var(--line)}
+    .hero-meta{display:flex;gap:22px;flex-wrap:wrap;margin-top:34px;color:#929bb8;font:10px "DM Mono",monospace;text-transform:uppercase;letter-spacing:1px}
+    .hero-meta strong{display:block;color:#e8edff;font:700 12px Manrope;margin-top:5px;letter-spacing:0;text-transform:none}
+    .scene{height:500px;position:relative;display:grid;place-items:center;perspective:1000px}
+    .orbit{position:absolute;width:390px;height:390px;border:1px solid rgba(99,217,255,.19);border-radius:50%;transform:rotateX(68deg) rotateZ(-20deg);box-shadow:0 0 40px #5b8cff0b,inset 0 0 40px #5b8cff0b;animation:orbit 16s linear infinite}
+    .orbit.two{width:455px;height:455px;border-color:rgba(167,139,250,.18);transform:rotateX(72deg) rotateZ(55deg);animation-duration:23s;animation-direction:reverse}
+    @keyframes orbit{to{transform:rotateX(68deg) rotateZ(340deg)}}
+    .orb{width:260px;height:260px;border-radius:50%;position:relative;transform-style:preserve-3d;animation:float 6s ease-in-out infinite;background:radial-gradient(circle at 30% 25%,#d4f8ff 0%,#64d9ff 5%,#3862c8 22%,#191b55 54%,#080b21 73%);box-shadow:inset -25px -25px 55px #030616,inset 14px 12px 30px #a7eaff88,0 0 45px #4c8dff66,0 0 110px #7c4dff33}
+    .orb:before,.orb:after{content:"";position:absolute;inset:12%;border-radius:50%;border:1px solid #9ceaff66;transform:rotateY(65deg) rotateZ(28deg);box-shadow:0 0 15px #5ddcff55}
+    .orb:after{inset:2%;transform:rotateY(75deg) rotateZ(-35deg);border-color:#c4a4ff55}
+    .orb-grid{position:absolute;inset:0;border-radius:50%;background:repeating-linear-gradient(0deg,transparent 0 17px,#9eeaff18 18px 19px),repeating-linear-gradient(90deg,transparent 0 17px,#9eeaff18 18px 19px);mask-image:radial-gradient(circle,#000 48%,transparent 72%);opacity:.7}
+    @keyframes float{0%,100%{transform:translateY(0) rotateY(-10deg) rotateX(8deg)}50%{transform:translateY(-17px) rotateY(12deg) rotateX(-4deg)}}
+    .float-card{position:absolute;padding:12px 15px;border:1px solid var(--line);border-radius:13px;background:rgba(12,18,40,.78);backdrop-filter:blur(12px);box-shadow:0 15px 45px #0006;font:10px "DM Mono",monospace;color:#c7d2f4;animation:float 5s ease-in-out infinite}
+    .float-card strong{display:block;color:var(--blue);font:700 12px Manrope;margin-bottom:3px}
+    .fc1{top:62px;left:0}.fc2{right:-3px;top:145px;animation-delay:-2s}.fc3{bottom:55px;left:30px;animation-delay:-1s}
+    section{padding:90px 0;scroll-margin-top:90px}
+    .section-head{margin-bottom:34px}.kicker{color:var(--blue);font:10px "DM Mono",monospace;letter-spacing:2px;text-transform:uppercase}
+    h2{font-size:clamp(28px,4vw,42px);letter-spacing:-1.8px;line-height:1.15;margin-top:9px}
+    .sub{color:var(--muted);max-width:650px;margin-top:10px;font-size:14px}
+    .glass{background:linear-gradient(135deg,rgba(22,29,58,.72),rgba(10,15,33,.65));border:1px solid var(--line);border-radius:20px;backdrop-filter:blur(12px);box-shadow:0 20px 60px #0002}
+    .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}
+    .about-card{padding:28px}.about-card p{color:var(--muted);font-size:14px;margin-top:12px}
+    .fact-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .fact{padding:20px}.fact small{font:10px "DM Mono";color:#8994b5}.fact strong{display:block;margin-top:7px;font-size:14px}
+    .skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .skill{padding:21px}.skill h3{font-size:14px;margin-bottom:13px}.chips{display:flex;flex-wrap:wrap;gap:8px}
+    .chip{font:10px "DM Mono",monospace;color:#cbd5f5;padding:7px 9px;border:1px solid #8293c52b;border-radius:8px;background:#879cff0b}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+    .project{padding:23px;position:relative;overflow:hidden;transition:.28s}
+    .project:hover{transform:translateY(-6px);border-color:#63d9ff66;box-shadow:0 20px 60px #1e6d9a20}
+    .project:after{content:"";position:absolute;width:170px;height:170px;right:-85px;top:-90px;border-radius:50%;background:radial-gradient(circle,#8b72ff33,transparent 70%)}
+    .project-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+    .project-icon{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:linear-gradient(135deg,#1b7598,#644eaa);font-size:19px}
+    .project-type{font:9px "DM Mono";color:var(--blue);text-transform:uppercase;letter-spacing:1px}
+    .project h3{font-size:19px;margin:18px 0 8px}.project p{color:var(--muted);font-size:12px;min-height:62px}
+    .project .chips{margin:16px 0 20px}.project-links{display:flex;gap:10px;flex-wrap:wrap}
+    .project-links a{font:10px "DM Mono";color:#dce5ff;border-bottom:1px solid #63d9ff66;padding-bottom:3px}
+    .timeline{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+    .timeline-card{padding:24px}.timeline-card h3{font-size:15px}.timeline-card p{color:var(--muted);font-size:12px;margin-top:7px}
+    .timeline-card .date{font:10px "DM Mono";color:var(--blue);margin-bottom:9px}
+    .contact{padding:34px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+    .contact p{color:var(--muted);font-size:13px;margin-top:8px}
+    footer{padding:25px 0 40px;color:#78819e;font:10px "DM Mono";text-align:center;border-top:1px solid #8793bd16}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:800px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding-top:135px;min-height:auto}.scene{height:390px;order:2}.orb{width:205px;height:205px}.orbit{width:300px;height:300px}.orbit.two{width:350px;height:350px}.fc1{left:2%}.fc2{right:0}.about-grid,.timeline{grid-template-columns:1fr}.skill-grid{grid-template-columns:1fr 1fr}.projects{grid-template-columns:1fr}.contact{align-items:flex-start;flex-direction:column}h1{letter-spacing:-2.5px}}
+    @media(max-width:480px){.wrap{width:calc(100% - 30px)}.skill-grid{grid-template-columns:1fr}.scene{height:340px}.float-card{font-size:9px;padding:9px 11px}.fc1{top:30px}.fc2{top:100px}.fc3{bottom:22px}.hero-meta{gap:14px}.about-card,.project{padding:20px}section{padding:70px 0}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}.reveal{opacity:1;transform:none}}
   </style>
 </head>
 <body>
-<header><nav class="wrap">
-  <a class="brand" href="#home">IRFANA<span>.</span></a>
-  <div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
-</nav></header>
+<canvas id="stars" aria-hidden="true"></canvas>
+<header class="nav">
+  <a class="brand" href="#home">IRFANA<span><b>.</b></span></a>
+  <nav class="navlinks" aria-label="Main navigation">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="nav-cta" href="#contact">LET'S CONNECT ↗</a>
+</header>
+
 <main>
-<section class="hero wrap" id="home">
-  <div>
-    <div class="eyebrow">Computer Science & Engineering Student</div>
-    <h1>Hi, I'm <span>Irfana Sheerin.</span></h1>
-    <p class="lead">Aspiring web developer interested in building useful, user-friendly web experiences. I enjoy learning new technologies and turning ideas into practical projects.</p>
-    <div class="actions">
-      <a class="btn primary" href="#projects">View My Projects</a>
-      <a class="btn secondary" href="mailto:irfanasheerin22@gmail.com">Contact Me</a>
+  <section class="hero wrap" id="home">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="dot"></span> AVAILABLE FOR INTERNSHIP OPPORTUNITIES</div>
+      <h1>Hi, I'm<br><span>Mohamed Irfana</span><br>Sheerin.</h1>
+      <p class="intro">Computer Science and Engineering student building thoughtful web experiences and exploring the world of cybersecurity. I enjoy turning ideas into useful, responsive applications.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#projects">Explore My Work ↘</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/irfana-sheerin-064509378/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+      <div class="hero-meta">
+        <div>FOCUS<strong>Full-Stack Development</strong></div>
+        <div>INTEREST<strong>Cybersecurity</strong></div>
+        <div>BASE<strong>Tamil Nadu, India</strong></div>
+      </div>
     </div>
-  </div>
-  <aside class="hero-card">
-    <div class="initials">IS</div>
-    <h3>Web Development</h3>
-    <p>HTML · CSS · JavaScript · React · Python · SQL</p>
-  </aside>
-</section>
+    <div class="scene" aria-label="Animated futuristic 3D-inspired digital sphere">
+      <div class="orbit"></div><div class="orbit two"></div>
+      <div class="orb"><div class="orb-grid"></div></div>
+      <div class="float-card fc1"><strong>01 / BUILD</strong>Web applications</div>
+      <div class="float-card fc2"><strong>02 / SECURE</strong>Think security-first</div>
+      <div class="float-card fc3"><strong>03 / GROW</strong>Learn every day ↗</div>
+    </div>
+  </section>
 
-<section class="section wrap" id="about">
-  <h2>About Me</h2>
-  <p class="lead">I am a Computer Science and Engineering student at SCAD College of Engineering and Technology. I have a foundation in frontend web development and programming, and I am building my practical skills through projects. I am a quick learner, adaptable, and motivated to gain real-world experience.</p>
-</section>
+  <section class="wrap" id="about">
+    <div class="section-head reveal"><div class="kicker">01 — ABOUT ME</div><h2>Curious mind. <span style="color:var(--blue)">Builder's mindset.</span></h2><p class="sub">A little about my background, what I enjoy building, and where I'm heading.</p></div>
+    <div class="about-grid reveal">
+      <article class="glass about-card"><div class="kicker">MY STORY</div><p>I'm a B.E. Computer Science and Engineering student at SCAD College of Engineering and Technology. I have hands-on experience with web development projects using React, JavaScript, Python and Flask, and I'm strengthening my skills through practical projects.</p><p>I'm especially interested in full-stack development and cybersecurity. I value clean interfaces, problem-solving, collaboration and continuous learning.</p></article>
+      <div class="fact-grid">
+        <div class="glass fact"><small>EDUCATION</small><strong>B.E. Computer Science</strong></div>
+        <div class="glass fact"><small>COLLEGE</small><strong>SCAD College of Engineering</strong></div>
+        <div class="glass fact"><small>INTEREST</small><strong>Web & Cybersecurity</strong></div>
+        <div class="glass fact"><small>APPROACH</small><strong>Learn · Build · Improve</strong></div>
+      </div>
+    </div>
+  </section>
 
-<section class="section wrap" id="skills">
-  <h2>Technical Skills</h2>
-  <div class="skills">
-    <span class="skill">HTML5</span><span class="skill">CSS3</span><span class="skill">JavaScript</span>
-    <span class="skill">React</span><span class="skill">Python</span><span class="skill">SQL</span>
-    <span class="skill">Flask</span><span class="skill">SQLite</span><span class="skill">Git & GitHub</span>
-    <span class="skill">Responsive Web Design</span>
-  </div>
-</section>
+  <section class="wrap" id="skills">
+    <div class="section-head reveal"><div class="kicker">02 — TOOLKIT</div><h2>Technologies I work with.</h2><p class="sub">A practical toolkit across frontend, backend, databases and development workflows.</p></div>
+    <div class="skill-grid reveal">
+      <div class="glass skill"><h3>⌘ Programming</h3><div class="chips"><span class="chip">Python</span><span class="chip">Java</span><span class="chip">C</span><span class="chip">JavaScript</span><span class="chip">TypeScript</span></div></div>
+      <div class="glass skill"><h3>◈ Frontend</h3><div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">React.js</span><span class="chip">Next.js</span><span class="chip">Tailwind CSS</span></div></div>
+      <div class="glass skill"><h3>⌘ Backend</h3><div class="chips"><span class="chip">Django</span><span class="chip">Flask</span><span class="chip">REST API Fundamentals</span></div></div>
+      <div class="glass skill"><h3>▤ Databases</h3><div class="chips"><span class="chip">MySQL</span><span class="chip">PostgreSQL</span><span class="chip">SQLite</span><span class="chip">SQL</span></div></div>
+      <div class="glass skill"><h3>⌁ Tools</h3><div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Docker</span><span class="chip">VS Code</span><span class="chip">Axios</span></div></div>
+      <div class="glass skill"><h3>⛨ Security & Core</h3><div class="chips"><span class="chip">Cybersecurity Fundamentals</span><span class="chip">URL Validation</span><span class="chip">Phishing Heuristics</span><span class="chip">OOP</span><span class="chip">DBMS</span></div></div>
+    </div>
+  </section>
 
-<section class="section wrap" id="projects">
-  <h2>Selected Projects</h2>
-  <p class="sub">A few projects that demonstrate my development interests and practical learning.</p>
-  <div class="grid">
-    <article class="card">
-      <h3>Product Admin Dashboard</h3>
-      <p>A frontend dashboard for managing product information. Admins can view products, add new products, edit product details and delete products.</p>
-      <div class="tags"><span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">Frontend</span><span class="tag">CRUD</span></div>
-      <div class="links"><a href="https://github.com/irfanasheerin22-cloud/product-admin-dashboard" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://product-admin-dashboard-e9u9.onrender.com/" target="_blank" rel="noreferrer">Live Demo ↗</a></div>
-    </article>
-    <article class="card">
-      <h3>BorderGuardX</h3>
-      <p>A project developed for a Smart India Hackathon initiative, focused on applying technology to a border-security problem statement.</p>
-      <div class="tags"><span class="tag">Web Development</span><span class="tag">Project Collaboration</span></div>
-      <div class="links"><a href="https://github.com/irfanasheerin22-cloud/BorderGuardX" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://borderguardx-web.onrender.com" target="_blank" rel="noreferrer">Live Demo ↗</a></div>
-    </article>
-    <article class="card">
-      <h3>PhishShare</h3>
-      <p>A collaborative phishing-warning web application for college communities. Users can report suspicious URLs, while administrators can review reports and update their status.</p>
-      <div class="tags"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">SQLite</span><span class="tag">HTML/CSS/JS</span></div>
-      <div class="links"><a href="https://github.com/smariammal-lab/PhishShare" target="_blank" rel="noreferrer">GitHub ↗</a></div>
-    </article>
-  </div>
-</section>
+  <section class="wrap" id="projects">
+    <div class="section-head reveal"><div class="kicker">03 — SELECTED WORK</div><h2>Projects built with purpose.</h2><p class="sub">A selection of projects that reflect my interest in useful products, web development and security.</p></div>
+    <div class="projects">
+      <article class="glass project reveal">
+        <div class="project-top"><div class="project-icon">▣</div><span class="project-type">DOCUMENT SCREENING</span></div>
+        <h3>BorderGuardX</h3><p>A document-screening web application using OCR-based text extraction, document validation, expiry checks and anomaly analysis.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Django</span><span class="chip">OCR</span><span class="chip">Docker</span></div>
+        <div class="project-links"><a href="https://github.com/irfanasheerin22-cloud/BorderGuardX" target="_blank" rel="noopener">GITHUB ↗</a><a href="https://borderguardx-web.onrender.com" target="_blank" rel="noopener">LIVE DEMO ↗</a></div>
+      </article>
+      <article class="glass project reveal">
+        <div class="project-top"><div class="project-icon">▤</div><span class="project-type">WEB APPLICATION</span></div>
+        <h3>Product Admin Dashboard</h3><p>A responsive admin dashboard for creating, viewing, updating and deleting product records, with search and listing tools.</p>
+        <div class="chips"><span class="chip">React.js</span><span class="chip">JavaScript</span><span class="chip">CRUD</span><span class="chip">Tailwind CSS</span></div>
+        <div class="project-links"><a href="https://github.com/irfanasheerin22-cloud/product-admin-dashboard" target="_blank" rel="noopener">GITHUB ↗</a><a href="https://product-admin-dashboard-e9u9.onrender.com/" target="_blank" rel="noopener">LIVE DEMO ↗</a></div>
+      </article>
+      <article class="glass project reveal">
+        <div class="project-top"><div class="project-icon">⛨</div><span class="project-type">CYBERSECURITY</span></div>
+        <h3>PhishShare</h3><p>A collaborative phishing-warning platform for college communities, supporting suspicious URL reports, heuristic checks and admin review.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">SQLite</span><span class="chip">HTML/CSS/JS</span></div>
+        <div class="project-links"><a href="https://github.com/smariammal-lab/PhishShare" target="_blank" rel="noopener">GITHUB ↗</a><a href="https://phishshare.onrender.com" target="_blank" rel="noopener">LIVE DEMO ↗</a></div>
+      </article>
+    </div>
+  </section>
 
-<section class="section wrap" id="education">
-  <h2>Education</h2>
-  <div class="edu">
-    <h3>Bachelor of Engineering – Computer Science and Engineering</h3>
-    <p>SCAD College of Engineering and Technology</p>
-    <p>Currently pursuing undergraduate studies.</p>
-  </div>
-</section>
+  <section class="wrap" id="journey">
+    <div class="section-head reveal"><div class="kicker">04 — JOURNEY</div><h2>Learning never stops.</h2><p class="sub">Education, certifications and experiences that keep shaping my growth.</p></div>
+    <div class="timeline">
+      <article class="glass timeline-card reveal"><div class="date">2024 — 2028</div><h3>B.E. — Computer Science and Engineering</h3><p>SCAD College of Engineering and Technology</p></article>
+      <article class="glass timeline-card reveal"><div class="date">CERTIFICATION</div><h3>The Joy of Computing Using Python</h3><p>NPTEL</p></article>
+      <article class="glass timeline-card reveal"><div class="date">CERTIFICATION</div><h3>Full Stack Development</h3><p>NoviTech</p></article>
+      <article class="glass timeline-card reveal"><div class="date">CERTIFICATION</div><h3>Cybersecurity Job Simulation</h3><p>Forage</p></article>
+      <article class="glass timeline-card reveal"><div class="date">CERTIFICATION</div><h3>Introduction to Python</h3><p>Simplilearn</p></article>
+      <article class="glass timeline-card reveal"><div class="date">EXPERIENCE</div><h3>Tutor — JuJu Education Center</h3><p>Teaching academic concepts and supporting student learning.</p></article>
+    </div>
+  </section>
 
-<section class="section wrap" id="contact">
-  <h2>Let's Connect</h2>
-  <p class="lead">I am open to internship opportunities, learning experiences and collaboration.</p>
-  <div class="actions">
-    <a class="btn primary" href="mailto:irfanasheerin22@gmail.com">Email Me</a>
-    <a class="btn secondary" href="https://github.com/irfanasheerin22-cloud" target="_blank" rel="noreferrer">GitHub Profile</a>
-  </div>
-</section>
+  <section class="wrap" id="contact">
+    <div class="glass contact reveal">
+      <div><div class="kicker">05 — CONTACT</div><h2>Let's build something meaningful.</h2><p>Open to internship opportunities, collaboration and learning from great teams.</p></div>
+      <div class="hero-actions">
+        <a class="btn primary" href="mailto:irfanasheerin22@gmail.com">Email Me ↗</a>
+        <a class="btn ghost" href="https://github.com/irfanasheerin22-cloud" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/irfana-sheerin-064509378/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </div>
+  </section>
 </main>
-<footer><div class="wrap">© 2026 Irfana Sheerin. Built with HTML and CSS.</div></footer>
+<footer><div class="wrap">© <span id="year"></span> Mohamed Irfana Sheerin · Designed with curiosity and code.</div></footer>
+
+<script>
+  // Lightweight star field: no 3D library required, so the page stays fast.
+  const canvas=document.getElementById('stars'),ctx=canvas.getContext('2d');let w,h,stars=[];
+  function resize(){w=canvas.width=window.innerWidth;h=canvas.height=window.innerHeight;stars=Array.from({length:Math.min(115,Math.floor(w*h/11000))},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.2+.25,a:Math.random()*.55+.15,s:Math.random()*.18+.04}));}
+  function draw(){ctx.clearRect(0,0,w,h);for(const p of stars){p.y-=p.s;if(p.y<0)p.y=h;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fillStyle=`rgba(170,205,255,${p.a})`;ctx.fill();}requestAnimationFrame(draw);}
+  resize();draw();window.addEventListener('resize',resize);
+  const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+  document.getElementById('year').textContent=new Date().getFullYear();
+</script>
 </body>
 </html>
