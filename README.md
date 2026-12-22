@@ -1,12 +1,17 @@
-# Irfana Sheerin — Portfolio
+# Irfana Sheerin — 3D-inspired Portfolio
 
-A responsive, single-page portfolio built with HTML and CSS.
+A responsive, premium dark developer portfolio with a CSS 3D-inspired animated orb, orbit rings, floating glass cards, a lightweight star field, and scroll reveal effects.
 
-## Publish it quickly with Render
-1. Create a new public GitHub repository, for example `irfana-portfolio`.
-2. Upload `index.html` to the repository root.
-3. In Render, choose **New → Static Site** and connect the repository.
-4. Set Build Command to blank and Publish Directory to `.`.
-5. Deploy. Render will provide a public URL you can share in the GAO assessment form.
+## Publish with GitHub + Render
+1. Open your `irfana-portfolio` GitHub repository.
+2. Replace the existing `index.html` with this new `index.html`.
+3. Commit the change to your default branch.
+4. If Render Auto-Deploy is enabled, it will publish automatically. Otherwise open your Render Static Site and choose Manual Deploy → Deploy latest commit.
+5. Open the Render Live URL and test all project, email, GitHub and LinkedIn links.
 
-Before publishing, verify that the email and project links are correct. Add your LinkedIn URL if you want it shown.
+No build command is needed for a static site. Publish directory: `.`
+
+## Notes
+- The 3D-inspired sphere and orbit effects are CSS-based for performance; no Three.js dependency is required.
+- The star field and scroll reveals use lightweight vanilla JavaScript.
+- Review every project description and link before sharing publicly.
